@@ -14,5 +14,5 @@ public interface EmployeeService {
 
     EmployeeDto updateEmployee(Long employeeId,EmployeeDto employeeDto );
 
-    void deletEmployee(Long employeeId);
+    void deleteEmployee(Long employeeId);
 }
